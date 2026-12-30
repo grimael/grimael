@@ -31,16 +31,16 @@ De la préparation des données à l’application qui les rend exploitables.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/grimael/opendataviz-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/opendataviz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/opendataviz-light.svg"><img src="./assets/projects/opendataviz-dark.svg" width="600" alt="OpenDataViz : illustration d’un pipeline de données, de la collecte à l’exploration."></picture></a>
-      <p><strong><a href="https://github.com/grimael/opendataviz-pipeline">OpenDataViz</a></strong><br>Un observatoire pour explorer les données économiques et sociales de l’Afrique, du pipeline ETL au tableau de bord.</p>
-      <p><code>Python</code> <code>DuckDB</code> <code>FastAPI</code></p>
-      <p><a href="https://github.com/grimael/opendataviz-pipeline">Code source</a> · <a href="https://www.grimael.dev/projects/opendataviz-observatoire-afrique/">Étude de cas</a></p>
+      <a href="https://github.com/grimael/opendataviz-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/opendataviz-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/opendataviz-light.svg"><img src="./assets/projects/opendataviz-dark.svg" width="600" alt="OpenDataViz : illustration d’un pipeline de données, de la collecte à l’exploration."></picture></a>
+      <p><strong><a href="https://github.com/grimael/opendataviz-agent">OpenDataViz (Agent &amp; Observatoire)</a></strong><br>Plateforme de données africaines (54 pays, 124 indicateurs) : pipeline DuckDB/dbt, copilote IA LangGraph et observatoire 3D.</p>
+      <p><code>Python</code> <code>DuckDB</code> <code>dbt</code> <code>LangGraph</code> <code>FastAPI</code></p>
+      <p><a href="https://opendataviz-agent.onrender.com/">Copilote IA</a> · <a href="https://opendataviz.onrender.com/">Observatoire</a> · <a href="https://github.com/grimael/opendataviz-agent">Code Agent</a> · <a href="https://github.com/grimael/opendataviz-pipeline">Code Dashboard</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/grimael/nps-fairness-modeling"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/nps-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/projects/nps-light.svg"><img src="./assets/projects/nps-dark.svg" width="600" alt="NPS et équité : illustration d’un réseau de Machine Learning."></picture></a>
-      <p><strong><a href="https://github.com/grimael/nps-fairness-modeling">NPS &amp; équité</a></strong><br>Prédire la satisfaction client en tenant compte du biais de sélection, de l’interprétabilité et de l’équité.</p>
-      <p><code>scikit-learn</code> <code>LightGBM</code> <code>SHAP</code></p>
-      <p><a href="https://github.com/grimael/nps-fairness-modeling">Code source</a> · <a href="https://www.grimael.dev/projects/prediction-nps-artefact/">Étude de cas</a></p>
+      <p><strong><a href="https://github.com/grimael/nps-fairness-modeling">NPS Intelligence &amp; équité</a></strong><br>Prédire le NPS des clients silencieux sous biais de sélection, avec interprétabilité SHAP, simulation ROI et audit d’équité.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>SHAP</code> <code>Streamlit</code></p>
+      <p><a href="https://nps-project.streamlit.app/">Démo live</a> · <a href="https://github.com/grimael/nps-fairness-modeling">Code source</a> · <a href="https://www.grimael.dev/projects/prediction-nps-artefact/">Étude de cas</a></p>
     </td>
   </tr>
   <tr>
